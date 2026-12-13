@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:31:02.345Z",
+  "updatedAt": "2026-12-13T16:37:44.282Z",
   "intervalMinutes": 15,
   "retentionHours": 24,
   "snapshots": [
@@ -670,6 +670,13 @@
     },
     {
       "timestamp": "2026-12-13T16:31:02.345Z",
+      "data": {
+        "success": true,
+        "online": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-13T16:37:44.282Z",
       "data": {
         "success": true,
         "online": 0
