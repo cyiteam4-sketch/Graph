@@ -1,29 +1,8 @@
 {
-  "updatedAt": "2026-12-19T23:15:24.633Z",
+  "updatedAt": "2026-12-19T23:30:46.087Z",
   "intervalMinutes": 15,
   "retentionHours": 24,
   "snapshots": [
-    {
-      "timestamp": "2026-12-18T23:15:28.349Z",
-      "data": {
-        "success": true,
-        "online": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:19:24.299Z",
-      "data": {
-        "success": true,
-        "online": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-18T23:30:43.678Z",
-      "data": {
-        "success": true,
-        "online": 0
-      }
-    },
     {
       "timestamp": "2026-12-18T23:45:25.873Z",
       "data": {
@@ -684,6 +663,13 @@
     },
     {
       "timestamp": "2026-12-19T23:15:24.633Z",
+      "data": {
+        "success": true,
+        "online": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-19T23:30:46.087Z",
       "data": {
         "success": true,
         "online": 0
