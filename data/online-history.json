@@ -1,15 +1,8 @@
 {
-  "updatedAt": "2026-12-25T19:00:48.124Z",
+  "updatedAt": "2026-12-25T19:15:29.993Z",
   "intervalMinutes": 15,
   "retentionHours": 24,
   "snapshots": [
-    {
-      "timestamp": "2026-12-24T19:15:25.648Z",
-      "data": {
-        "success": true,
-        "online": 0
-      }
-    },
     {
       "timestamp": "2026-12-24T19:30:42.984Z",
       "data": {
@@ -635,6 +628,13 @@
     },
     {
       "timestamp": "2026-12-25T19:00:48.124Z",
+      "data": {
+        "success": true,
+        "online": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-25T19:15:29.993Z",
       "data": {
         "success": true,
         "online": 0
